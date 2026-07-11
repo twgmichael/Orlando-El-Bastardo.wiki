@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/ESCALATION-PROTOCOL.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/ESCALATION-PROTOCOL.md) @ `1455352` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/ESCALATION-PROTOCOL.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/ESCALATION-PROTOCOL.md) @ `33ea29e` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # Escalation Protocol
 

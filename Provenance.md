@@ -1,4 +1,4 @@
-> Mirrored from [`docs/PROVENANCE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/PROVENANCE.md) @ `1455352` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/PROVENANCE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/PROVENANCE.md) @ `33ea29e` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # Asset provenance & license register
 
