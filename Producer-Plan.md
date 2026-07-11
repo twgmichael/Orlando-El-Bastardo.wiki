@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/PRODUCER-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/PRODUCER-PLAN.md) @ `2b08632` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/PRODUCER-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/PRODUCER-PLAN.md) @ `98db178` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # The Producer — plan for script-to-render oversight (provided assets only)
 
