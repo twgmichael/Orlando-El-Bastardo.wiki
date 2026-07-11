@@ -17,6 +17,8 @@
 - [Producer Plan](Producer-Plan)
 - [Escalation Protocol](Escalation-Protocol)
 - [Seamless Run Plan](Seamless-Run-Plan)
+- [Publishing Plan](Publishing-Plan)
+- [Wiki Sync Plan](Wiki-Sync-Plan)
 
 **Journal**
 - [Goal Review (2026-07-06)](Goal-Review-2026-07-06)

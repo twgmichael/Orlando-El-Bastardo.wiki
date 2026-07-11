@@ -1,4 +1,4 @@
-> Mirrored from [`docs/RESOURCES.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/RESOURCES.md) @ `98db178` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/RESOURCES.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/RESOURCES.md) @ `1455352` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # Resources needed to get started
 
