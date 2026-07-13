@@ -4,6 +4,7 @@
 - [Architecture](Architecture)
 - [Schema](Schema)
 - [Bar Scene](Bar-Scene)
+- [JourneyBlaster](JourneyBlaster)
 
 **Standards**
 - [Rigging](Rigging)
