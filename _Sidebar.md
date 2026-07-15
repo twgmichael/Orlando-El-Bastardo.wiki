@@ -5,6 +5,8 @@
 - [Schema](Schema)
 - [Bar Scene](Bar-Scene)
 - [JourneyBlaster](JourneyBlaster)
+- [Spacescape](Spacescape)
+- [Flight Animation](Flight-Animation)
 
 **Standards**
 - [Rigging](Rigging)
@@ -12,6 +14,7 @@
 - [Decisions](Decisions)
 - [Open Questions](Open-Questions)
 - [Resources](Resources)
+- [Security](Security)
 
 **Planning**
 - [Agent Workflow Plan](Agent-Workflow-Plan)
@@ -20,6 +23,13 @@
 - [Seamless Run Plan](Seamless-Run-Plan)
 - [Publishing Plan](Publishing-Plan)
 - [Wiki Sync Plan](Wiki-Sync-Plan)
+- [Agent Bus Plan](Agent-Bus-Plan)
+- [Production Designer Plan](Production-Designer-Plan)
+- [Worker Agent Plan](Worker-Agent-Plan)
+- [Studio Harness Vision](Studio-Harness-Vision)
+- [Studio Harness Ansible Spec](Studio-Harness-Ansible-Spec)
+- [Asset Registry Plan](Asset-Registry-Plan)
+- [Conversation To Build Loop](Conversation-To-Build-Loop)
 
 **Journal**
 - [Goal Review (2026-07-06)](Goal-Review-2026-07-06)

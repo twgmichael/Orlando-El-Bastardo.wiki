@@ -1,4 +1,4 @@
-> Mirrored from [`docs/DECISIONS.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/DECISIONS.md) @ `10171c7` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/DECISIONS.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/DECISIONS.md) @ `1eb1b40` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # Decisions (locked in research phase, 2026-07-03)
 
