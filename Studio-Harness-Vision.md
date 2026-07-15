@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/STUDIO-HARNESS-VISION.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/STUDIO-HARNESS-VISION.md) @ `1eb1b40` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/STUDIO-HARNESS-VISION.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/STUDIO-HARNESS-VISION.md) @ `ce529b1` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # Studio Production Pipeline Harness — Vision and Architecture
 

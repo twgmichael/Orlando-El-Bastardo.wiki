@@ -1,4 +1,4 @@
-> Mirrored from [`docs/OPEN-QUESTIONS.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/OPEN-QUESTIONS.md) @ `1eb1b40` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/OPEN-QUESTIONS.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/OPEN-QUESTIONS.md) @ `ce529b1` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # Open questions
 
