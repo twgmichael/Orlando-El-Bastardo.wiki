@@ -15,6 +15,8 @@
 - [Open Questions](Open-Questions)
 - [Resources](Resources)
 - [Security](Security)
+- [Asset Location Orientation Standard](Asset-Location-Orientation-Standard)
+- [Documentation Taxonomy And Metadata](Documentation-Taxonomy-And-Metadata)
 
 **Planning**
 - [Agent Workflow Plan](Agent-Workflow-Plan)

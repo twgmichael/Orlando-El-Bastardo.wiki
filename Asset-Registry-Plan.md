@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/ASSET-REGISTRY-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/ASSET-REGISTRY-PLAN.md) @ `2438716` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/ASSET-REGISTRY-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/ASSET-REGISTRY-PLAN.md) @ `03d31d3` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # Asset Registry — Harness DB Plan
 

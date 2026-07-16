@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/WIKI-SYNC-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/WIKI-SYNC-PLAN.md) @ `2438716` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/WIKI-SYNC-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/WIKI-SYNC-PLAN.md) @ `03d31d3` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # Wiki sync plan — docs → GitHub wiki, automated on push
 
