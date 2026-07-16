@@ -1,4 +1,4 @@
-> Mirrored from [`docs/world-building/SPACESCAPE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/world-building/SPACESCAPE.md) @ `bab5325` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/world-building/SPACESCAPE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/world-building/SPACESCAPE.md) @ `cc62894` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `design_record` / `active` / canonical for `spacescape_environment` / created `2026-07-13T16:07:33-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Spacescape / Starfield Environment

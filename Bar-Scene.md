@@ -1,4 +1,4 @@
-> Mirrored from [`docs/BAR-SCENE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/BAR-SCENE.md) @ `bab5325` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/BAR-SCENE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/BAR-SCENE.md) @ `cc62894` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `design_record` / `active` / canonical for `bar_scene_integration_target` / created `2026-07-03T21:44:09-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # First integration target — "Hero in a bar chatting with a bartender"
