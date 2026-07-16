@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/PROGRESS-2026-07-06-PHASE4-5.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/PROGRESS-2026-07-06-PHASE4-5.md) @ `b2ebbff` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/PROGRESS-2026-07-06-PHASE4-5.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/PROGRESS-2026-07-06-PHASE4-5.md) @ `103c91e` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # Progress — 2026-07-06 — Phases 4 & 5: exporters, integration, LLM translator
 

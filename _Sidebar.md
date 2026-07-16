@@ -30,6 +30,10 @@
 - [Studio Harness Ansible Spec](Studio-Harness-Ansible-Spec)
 - [Asset Registry Plan](Asset-Registry-Plan)
 - [Conversation To Build Loop](Conversation-To-Build-Loop)
+- [Scene Graph Primitive Builder Plan](Scene-Graph-Primitive-Builder-Plan)
+- [Studio Chat Endpoint Plan](Studio-Chat-Endpoint-Plan)
+- [Studio State Endpoints Plan](Studio-State-Endpoints-Plan)
+- [Local Worker Operations Fix Plan](Local-Worker-Operations-Fix-Plan)
 
 **Journal**
 - [Goal Review (2026-07-06)](Goal-Review-2026-07-06)

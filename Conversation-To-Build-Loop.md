@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/CONVERSATION-TO-BUILD-LOOP.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/CONVERSATION-TO-BUILD-LOOP.md) @ `b2ebbff` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/CONVERSATION-TO-BUILD-LOOP.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/CONVERSATION-TO-BUILD-LOOP.md) @ `103c91e` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # Conversation-to-Build Loop
 
