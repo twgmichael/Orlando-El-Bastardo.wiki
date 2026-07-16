@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/GOAL-REVIEW-AND-RECOMMENDATIONS-2026-07-06.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/GOAL-REVIEW-AND-RECOMMENDATIONS-2026-07-06.md) @ `ce529b1` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/GOAL-REVIEW-AND-RECOMMENDATIONS-2026-07-06.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/GOAL-REVIEW-AND-RECOMMENDATIONS-2026-07-06.md) @ `b2ebbff` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # Goal review & recommendations — 2026-07-06
 

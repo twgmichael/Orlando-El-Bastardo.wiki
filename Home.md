@@ -1,4 +1,4 @@
-> Mirrored from [`docs/README.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/README.md) @ `ce529b1` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/README.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/README.md) @ `b2ebbff` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # Orlando El Bastardo — Documentation
 
