@@ -1,4 +1,5 @@
-> Mirrored from [`docs/planning/AGENT-BUS-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/AGENT-BUS-PLAN.md) @ `03d31d3` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/AGENT-BUS-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/AGENT-BUS-PLAN.md) @ `dc7cc4b` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Metadata: `plan` / `draft` / canonical for `agent_bus` / created `2026-07-11T21:49:46-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Agent bus plan — GitHub Issues/Project as the crew's coordination substrate
 

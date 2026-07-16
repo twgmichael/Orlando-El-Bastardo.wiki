@@ -1,4 +1,5 @@
-> Mirrored from [`docs/planning/ASSET-LOCATION-ORIENTATION-STANDARD.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/ASSET-LOCATION-ORIENTATION-STANDARD.md) @ `03d31d3` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/ASSET-LOCATION-ORIENTATION-STANDARD.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/ASSET-LOCATION-ORIENTATION-STANDARD.md) @ `dc7cc4b` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Metadata: `standard` / `active` / canonical for `asset_location_orientation` / created `2026-07-16T08:09:14-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Asset And Location Orientation Standard
 

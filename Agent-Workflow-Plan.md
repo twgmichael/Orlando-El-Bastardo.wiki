@@ -1,4 +1,5 @@
-> Mirrored from [`docs/planning/AGENT-WORKFLOW-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/AGENT-WORKFLOW-PLAN.md) @ `03d31d3` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/AGENT-WORKFLOW-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/AGENT-WORKFLOW-PLAN.md) @ `dc7cc4b` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Metadata: `plan` / `active` / canonical for `agent_workflow` / created `2026-07-07T12:09:53-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Agentic Workflow Plan — Orchestrator + Tiered Model Delegation
 

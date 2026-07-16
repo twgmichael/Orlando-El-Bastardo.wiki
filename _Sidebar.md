@@ -12,7 +12,6 @@
 - [Rigging](Rigging)
 - [Provenance](Provenance)
 - [Decisions](Decisions)
-- [Open Questions](Open-Questions)
 - [Resources](Resources)
 - [Security](Security)
 - [Asset Location Orientation Standard](Asset-Location-Orientation-Standard)
@@ -38,8 +37,9 @@
 - [Local Worker Operations Fix Plan](Local-Worker-Operations-Fix-Plan)
 
 **Journal**
-- [Goal Review (2026-07-06)](Goal-Review-2026-07-06)
+- [Goal Review (2026-07-06, Archived)](Goal-Review-2026-07-06)
 - [Animated Preview (2026-07-05)](Progress-2026-07-05-Animated-Preview)
+- [Goal Review (2026-07-16)](Goal-Review-2026-07-16)
 - [Phases 4-5 (2026-07-06)](Progress-2026-07-06-Phase-4-5)
 
 **Tracking**
