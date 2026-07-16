@@ -1,4 +1,4 @@
-> Mirrored from [`PROJECT-DONE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-DONE.md) @ `103c91e` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`PROJECT-DONE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-DONE.md) @ `2438716` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 
 # PROJECT-DONE — Orlando El Bastardo
 
