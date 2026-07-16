@@ -1,31 +1,64 @@
-> Mirrored from [`docs/README.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/README.md) @ `dc7cc4b` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
-> Metadata: `reference` / `active` / canonical for `documentation_index` / created `2026-07-13T19:47:43-04:00` / updated `2026-07-16T10:13:39-04:00`
+> Mirrored from [`docs/README.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/README.md) @ `bab5325` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Metadata: `reference` / `active` / canonical for `documentation_index` / created `2026-07-13T19:47:43-04:00` / updated `2026-07-16T12:06:15-04:00`
 
 # Orlando El Bastardo — Documentation
 
-3D animation orchestration pipeline. Human-authored content is compiled into
-validated scene specifications and exporter-ready files for Blender, Godot, and
-USD workflows. A local LLM translates approved source content into structured
-pipeline data — it does not generate pixels, fabricate imagery, or write story.
+Orlando El Bastardo is a deterministic 3D animation studio pipeline moving from
+screenplay-to-render automation into a conversational build loop: creative
+prompt, structured scene plan, validated job, visible review artifact, and
+traceable production output. Human-authored story remains the source. Local LLMs
+translate intent into constrained pipeline data; they do not generate pixels,
+fabricate imagery, or write final production files without validation.
 
-## Documents
+## Documentation Map
 
-Public wiki publishing is controlled by front matter in each markdown file:
-`wiki: true`, `wiki_group`, `wiki_page`, and `wiki_order`. `docs/local/**`
-remains local-only and is always excluded from the wiki sync.
+This Home page lists current, active public documentation. Historical,
+superseded, and cleanup-target documents may remain in the repository, but they
+are not front-door reading unless they still serve the active production state.
 
-- [Architecture](Architecture) — stack, processing pipeline, key principles
-- [Schema](Schema) — canonical objects, SceneSpec/ShotSpec/cue design, intent boundary
-- [Resources](Resources) — software, hardware, asset sources, licensing policy
+## Core References
+
+- [Architecture](Architecture) — stack, processing pipeline, and key principles
+- [Schema](Schema) — production schema, conversational scene-plan layers, and intent boundary
 - [Bar Scene](Bar-Scene) — first integration target: assets, marks, animations, cameras
-- [Decisions](Decisions) — locked decisions from the research phase
-- [OPEN-QUESTIONS.md](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/OPEN-QUESTIONS.md) — unresolved design questions
-- [JourneyBlaster](JourneyBlaster) — JB100 / JB5K ship design record
+- [Rigging](Rigging) — character skeleton, animation naming, and retargeting standard
+- [Provenance](Provenance) — asset sources, licensing, and ownership register
+- [Resources](Resources) — software, hardware, asset sources, and licensing policy
+- [Security](Security) — privacy, ignored outputs, and public-repo safety posture
+- [Decisions](Decisions) — locked project decisions
+
+## Active Standards And Plans
+
+- [Asset Location Orientation Standard](Asset-Location-Orientation-Standard) — OEB local axis standard for assets and locations
+- [Documentation Taxonomy And Metadata](Documentation-Taxonomy-And-Metadata) — front matter taxonomy, lifecycle states, and wiki routing metadata
+- [Wiki Sync Plan](Wiki-Sync-Plan) — generated wiki publishing flow and lifecycle pruning rules
+- [Studio Chat Endpoint Plan](Studio-Chat-Endpoint-Plan) — conversational prompt-to-job endpoint plan
+- [Scene Graph Primitive Builder Plan](Scene-Graph-Primitive-Builder-Plan) — structured scene-plan and primitive-builder contract
+- [Asset Registry Plan](Asset-Registry-Plan) — lean registry for conversation grounding and pipeline lookup
+- [Conversation To Build Loop](Conversation-To-Build-Loop) — conversational studio loop direction
+- [Studio Harness Vision](Studio-Harness-Vision) — studio harness product and operations vision
+- [Worker Agent Plan](Worker-Agent-Plan) — worker agent architecture and remaining install work
+- [Agent Bus Plan](Agent-Bus-Plan) — planned production issue bus
+- [Publishing Plan](Publishing-Plan) — public publishing and render upload flow
+
+## Tracking
+
+- [Roadmap](Roadmap) — active roadmap and current priorities
+- [Journal Log](Journal-Log) — completed work and evidence ledger
 
 ## World-building
 
 - [Spacescape](Spacescape) — deep-space environment: starfield, sun, planet; discovery, options, decision, implementation spec
 - [Flight Animation](Flight-Animation) — flight animation patterns: hero-in-rolling-ship tracking, two-phase choreography, sweep-hold-track camera
+- [JourneyBlaster](JourneyBlaster) — JB100 / JB5K ship design record
+
+## Publishing Rules
+
+Public wiki publishing is controlled by front matter in each markdown file:
+`wiki: true`, `wiki_group`, `wiki_page`, and `wiki_order`. Lifecycle status is
+part of routing: `active`, `archived`, and `superseded` pages can publish when
+explicitly routed; `remove_next_cleanup` is a tombstone and is pruned from the
+wiki on sync. `docs/local/**` remains local-only and is always excluded.
 
 ## Non-goals
 
