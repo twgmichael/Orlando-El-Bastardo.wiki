@@ -20,6 +20,7 @@
 **Planning**
 - [Agent Workflow Plan](Agent-Workflow-Plan)
 - [Producer Plan](Producer-Plan)
+- [Director Role Plan](Director-Role-Plan)
 - [Escalation Protocol](Escalation-Protocol)
 - [Seamless Run Plan](Seamless-Run-Plan)
 - [Publishing Plan](Publishing-Plan)

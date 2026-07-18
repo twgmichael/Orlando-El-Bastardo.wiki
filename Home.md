@@ -1,14 +1,14 @@
-> Mirrored from [`docs/README.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/README.md) @ `cc62894` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
-> Metadata: `reference` / `active` / canonical for `documentation_index` / created `2026-07-13T19:47:43-04:00` / updated `2026-07-16T12:06:15-04:00`
+> Mirrored from [`docs/README.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/README.md) @ `ff1706e` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Metadata: `reference` / `active` / canonical for `documentation_index` / created `2026-07-13T19:47:43-04:00` / updated `2026-07-16T19:16:39-04:00`
 
 # Orlando El Bastardo — Documentation
 
-Orlando El Bastardo is a deterministic 3D animation studio pipeline moving from
-screenplay-to-render automation into a conversational build loop: creative
-prompt, structured scene plan, validated job, visible review artifact, and
-traceable production output. Human-authored story remains the source. Local LLMs
-translate intent into constrained pipeline data; they do not generate pixels,
-fabricate imagery, or write final production files without validation.
+Orlando El Bastardo is a deterministic 3D animation studio pipeline with a
+working conversational build loop: creative prompt, structured scene plan,
+validated job, worker render, visible review artifact, and traceable production
+output. Human-authored story remains the source. Local LLMs translate intent
+into constrained pipeline data; they do not generate pixels, fabricate imagery,
+or write final production files without validation.
 
 ## Documentation Map
 
@@ -32,12 +32,12 @@ are not front-door reading unless they still serve the active production state.
 - [Asset Location Orientation Standard](Asset-Location-Orientation-Standard) — OEB local axis standard for assets and locations
 - [Documentation Taxonomy And Metadata](Documentation-Taxonomy-And-Metadata) — front matter taxonomy, lifecycle states, and wiki routing metadata
 - [Wiki Sync Plan](Wiki-Sync-Plan) — generated wiki publishing flow and lifecycle pruning rules
-- [Studio Chat Endpoint Plan](Studio-Chat-Endpoint-Plan) — conversational prompt-to-job endpoint plan
+- [Studio Chat Endpoint Plan](Studio-Chat-Endpoint-Plan) — environment-neutral conversational prompt-to-job endpoint plan
 - [Scene Graph Primitive Builder Plan](Scene-Graph-Primitive-Builder-Plan) — structured scene-plan and primitive-builder contract
 - [Asset Registry Plan](Asset-Registry-Plan) — lean registry for conversation grounding and pipeline lookup
-- [Conversation To Build Loop](Conversation-To-Build-Loop) — conversational studio loop direction
+- [Conversation To Build Loop](Conversation-To-Build-Loop) — prompt-to-render loop verified across local/staging configuration
 - [Studio Harness Vision](Studio-Harness-Vision) — studio harness product and operations vision
-- [Worker Agent Plan](Worker-Agent-Plan) — worker agent architecture and remaining install work
+- [Worker Agent Plan](Worker-Agent-Plan) — worker agent architecture, environment selection, and remaining install work
 - [Agent Bus Plan](Agent-Bus-Plan) — planned production issue bus
 - [Publishing Plan](Publishing-Plan) — public publishing and render upload flow
 
