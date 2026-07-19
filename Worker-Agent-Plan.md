@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/WORKER-AGENT-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/WORKER-AGENT-PLAN.md) @ `ff1706e` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/WORKER-AGENT-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/WORKER-AGENT-PLAN.md) @ `c5a1810` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `active` / canonical for `worker_agent` / created `2026-07-14T18:00:35-04:00` / updated `2026-07-16T19:16:39-04:00`
 
 # Worker agent plan — cross-platform harness workers + macOS menu bar
