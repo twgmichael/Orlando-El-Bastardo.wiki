@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/SCENE-GRAPH-PRIMITIVE-BUILDER-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/SCENE-GRAPH-PRIMITIVE-BUILDER-PLAN.md) @ `045fd2d` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/SCENE-GRAPH-PRIMITIVE-BUILDER-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/SCENE-GRAPH-PRIMITIVE-BUILDER-PLAN.md) @ `5ba07de` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `active` / canonical for `scene_graph_primitive_builder` / created `2026-07-15T09:25:43-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Scene Graph Primitive Builder Plan

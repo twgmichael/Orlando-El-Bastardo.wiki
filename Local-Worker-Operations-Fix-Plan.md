@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/LOCAL-WORKER-OPERATIONS-FIX-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/LOCAL-WORKER-OPERATIONS-FIX-PLAN.md) @ `045fd2d` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/LOCAL-WORKER-OPERATIONS-FIX-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/LOCAL-WORKER-OPERATIONS-FIX-PLAN.md) @ `5ba07de` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `active` / canonical for `local_worker_operations` / created `2026-07-15T21:13:15-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Local Worker Operations Fix Plan
