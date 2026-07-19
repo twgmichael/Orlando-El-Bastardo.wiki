@@ -1,4 +1,4 @@
-> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `ca4fd45` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `045fd2d` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `register` / `active` / canonical for `project_roadmap` / created `2026-07-14T18:01:04-04:00` / updated `2026-07-16T19:16:39-04:00`
 
 # PROJECT-TODO — Orlando El Bastardo
@@ -104,7 +104,7 @@ storytelling pipeline.
 Harness spec: `docs/planning/studio-production-pipeline-harness-ansible-spec.json`.
 Agent bus plan: `docs/planning/AGENT-BUS-PLAN.md` (PLANNED, not built).
 Worker plan: `docs/planning/WORKER-AGENT-PLAN.md`.
-Control plane on docker-pi-01 at `http://oeb-studio.docker-pi`; mac-mini
+Control plane on docker-pi-01 at `http://oeb-studio.docker-pi`; `render-mac-01`
 worker registered; local and staging harness targets are selected by
 environment; first docker-pi prompt-to-render job completed end-to-end.
 
