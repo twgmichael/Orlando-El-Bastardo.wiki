@@ -28,6 +28,7 @@
 - [Agent Bus Plan](Agent-Bus-Plan)
 - [Production Designer Plan](Production-Designer-Plan)
 - [Worker Agent Plan](Worker-Agent-Plan)
+- [Render PC Windows Boot Kiosk Plan](Render-PC-Windows-Boot-Kiosk-Plan)
 - [Studio Harness Vision](Studio-Harness-Vision)
 - [Studio Harness Ansible Spec](Studio-Harness-Ansible-Spec)
 - [Asset Registry Plan](Asset-Registry-Plan)

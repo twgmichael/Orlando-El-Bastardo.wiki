@@ -1,4 +1,4 @@
-> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `5ba07de` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `c024dc3` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `register` / `active` / canonical for `project_roadmap` / created `2026-07-14T18:01:04-04:00` / updated `2026-07-19T03:45:00-04:00`
 
 # PROJECT-TODO — Orlando El Bastardo
@@ -135,9 +135,10 @@ GPU-accelerated review-render jobs completed end-to-end.
   render image artifacts prune after 7 days while preserving latest active
   asset galleries
 - [x] Add boot-time render PC warning/status kiosk — DONE 2026-07-19;
-  `render-pc-01` now starts a no-login X/`surf` kiosk with DO NOT POWER OFF
-  warning, worker/job/GPU status, and a slideshow of the five newest local
-  render images from its output root
+  `render-pc-01` now starts a no-login X/`surf` kiosk with the
+  `Safe to turn off screen.` / `DO NOT TURN OFF PC.` warning,
+  worker/job/GPU status, and a slideshow of the five newest local render
+  images from its output root
 - [ ] Add `pyproject.toml` to worker for clean `pip install -e .` installs
 - [ ] Agent bus (AGENT-BUS-PLAN.md build checklist):
   - [ ] Human: create GitHub Project + add `project` scope to `gh` auth

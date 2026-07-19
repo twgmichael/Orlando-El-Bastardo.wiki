@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/STUDIO-HARNESS-ANSIBLE-SPEC.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/STUDIO-HARNESS-ANSIBLE-SPEC.md) @ `5ba07de` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/STUDIO-HARNESS-ANSIBLE-SPEC.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/STUDIO-HARNESS-ANSIBLE-SPEC.md) @ `c024dc3` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `spec` / `active` / canonical for `studio_harness_ansible` / created `2026-07-14T18:58:41-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Studio Production Pipeline Harness — Ansible + Docker Implementation Spec
