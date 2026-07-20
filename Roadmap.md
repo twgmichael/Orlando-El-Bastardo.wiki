@@ -1,4 +1,4 @@
-> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `c024dc3` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `6451fdf` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `register` / `active` / canonical for `project_roadmap` / created `2026-07-14T18:01:04-04:00` / updated `2026-07-19T03:45:00-04:00`
 
 # PROJECT-TODO — Orlando El Bastardo
@@ -139,6 +139,28 @@ GPU-accelerated review-render jobs completed end-to-end.
   `Safe to turn off screen.` / `DO NOT TURN OFF PC.` warning,
   worker/job/GPU status, and a slideshow of the five newest local render
   images from its output root
+- [x] Enhance first-class scene renders with draft/preview/final progress —
+  add `draft` quality, ETA seeded from preview timing, phase-aware progress,
+  stale-frame warnings, and intermittent `scene.progress_frame` uploads for
+  long renders. See
+  `docs/planning/SCENE-RENDER-JOB-TYPE-PLAN.md`.
+- [ ] Add failed jobs section to harness dashboard — show failed jobs from the
+  last 24 hours so render failures remain visible from the main index instead
+  of disappearing into the status count.
+- [x] Add per-job Blender timeout for scene renders — support
+  `blender_timeout_seconds`, set quality-aware defaults, and have the worker
+  use the payload timeout over the adapter default so final animation renders
+  are not killed by the worker-wide 2-hour cap. See
+  `docs/planning/SCENE-RENDER-JOB-TYPE-PLAN.md`.
+- [x] Add active-job-safe worker update control plane — workers report agent
+  version and git SHA, support drain mode, queue harness-triggered updates
+  until idle, and block draining/updating workers from claiming new jobs. See
+  `docs/planning/SCENE-RENDER-JOB-TYPE-PLAN.md`.
+- [ ] Add worker self-update executor and post-update probes — once a worker
+  reaches `ready_to_update`, run the approved code sync/restart path and verify
+  heartbeat, reported git SHA, capabilities, Blender executable, and GPU health
+  before returning the worker to the eligible pool. See
+  `docs/planning/SCENE-RENDER-JOB-TYPE-PLAN.md`.
 - [ ] Add `pyproject.toml` to worker for clean `pip install -e .` installs
 - [ ] Agent bus (AGENT-BUS-PLAN.md build checklist):
   - [ ] Human: create GitHub Project + add `project` scope to `gh` auth

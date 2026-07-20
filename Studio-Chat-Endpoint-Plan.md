@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/STUDIO-CHAT-ENDPOINT-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/STUDIO-CHAT-ENDPOINT-PLAN.md) @ `c024dc3` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/STUDIO-CHAT-ENDPOINT-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/STUDIO-CHAT-ENDPOINT-PLAN.md) @ `6451fdf` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `active` / canonical for `studio_chat_endpoint` / created `2026-07-15T15:04:43-04:00` / updated `2026-07-16T19:16:39-04:00`
 
 # Studio Chat Endpoint Plan
