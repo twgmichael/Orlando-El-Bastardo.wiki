@@ -35,6 +35,7 @@
 - [Conversation To Build Loop](Conversation-To-Build-Loop)
 - [Scene Graph Primitive Builder Plan](Scene-Graph-Primitive-Builder-Plan)
 - [Studio Chat Endpoint Plan](Studio-Chat-Endpoint-Plan)
+- [Studio Harness Dashboard Operations Plan](Studio-Harness-Dashboard-Operations-Plan)
 - [Studio State Endpoints Plan](Studio-State-Endpoints-Plan)
 - [Local Worker Operations Fix Plan](Local-Worker-Operations-Fix-Plan)
 
