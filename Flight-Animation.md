@@ -1,4 +1,4 @@
-> Mirrored from [`docs/world-building/FLIGHT-ANIMATION.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/world-building/FLIGHT-ANIMATION.md) @ `4c1d7da` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/world-building/FLIGHT-ANIMATION.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/world-building/FLIGHT-ANIMATION.md) @ `9cf85a0` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `reference` / `active` / canonical for `flight_animation_patterns` / created `2026-07-13T19:47:38-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Flight Animation — Techniques and Patterns

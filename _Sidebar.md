@@ -29,6 +29,7 @@
 - [Production Designer Plan](Production-Designer-Plan)
 - [Worker Agent Plan](Worker-Agent-Plan)
 - [Render PC Windows Boot Kiosk Plan](Render-PC-Windows-Boot-Kiosk-Plan)
+- [GPU Forced Blender Render Plan](GPU-Forced-Blender-Render-Plan)
 - [Studio Harness Vision](Studio-Harness-Vision)
 - [Studio Harness Ansible Spec](Studio-Harness-Ansible-Spec)
 - [Asset Registry Plan](Asset-Registry-Plan)

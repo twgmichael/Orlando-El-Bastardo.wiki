@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/PUBLISHING-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/PUBLISHING-PLAN.md) @ `4c1d7da` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/PUBLISHING-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/PUBLISHING-PLAN.md) @ `9cf85a0` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `draft` / canonical for `publishing_plan` / created `2026-07-11T19:23:18-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Publishing plan — automatic YouTube upload of renders
