@@ -1,4 +1,4 @@
-> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `853aeb8` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `4c1d7da` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `register` / `active` / canonical for `project_roadmap` / created `2026-07-14T18:01:04-04:00` / updated `2026-07-20T10:40:00-04:00`
 
 # PROJECT-TODO — Orlando El Bastardo
@@ -133,6 +133,10 @@ GPU-accelerated review-render jobs completed end-to-end.
   stale-frame warnings, and intermittent `scene.progress_frame` uploads for
   long renders. See
   `docs/planning/SCENE-RENDER-JOB-TYPE-PLAN.md`.
+- [x] Adopt draft/preview/final render quality language across harness asset
+  and scene render requests — `draft` is the fastest blocking/check pass,
+  `preview` is middle quality for review, and `final` is delivery-quality
+  output. See `docs/planning/HARNESS-RENDER-QUALITY-LANGUAGE.md`.
 - [ ] Add failed jobs section to harness dashboard — show failed jobs from the
   last 24 hours so render failures remain visible from the main index instead
   of disappearing into the status count.

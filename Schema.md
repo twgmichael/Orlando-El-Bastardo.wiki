@@ -1,4 +1,4 @@
-> Mirrored from [`docs/SCHEMA.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/SCHEMA.md) @ `853aeb8` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/SCHEMA.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/SCHEMA.md) @ `4c1d7da` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `spec` / `active` / canonical for `production_schema` / created `2026-07-06T09:00:16-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Schema design
@@ -46,6 +46,8 @@ discriminated union keyed on a `type` field.
 - Prefer discriminated unions for cue types using a `type` field.
 - Validate before export.
 - Use a canonical schema with exporter-specific target adapters.
+- Use `draft`, `preview`, and `final` as the canonical render quality values
+  for harness asset and scene render requests.
 
 ## Conversational asset-detail schema
 
