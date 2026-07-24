@@ -1,4 +1,4 @@
-> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `fb2f117` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `5019923` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `register` / `active` / canonical for `project_roadmap` / created `2026-07-14T18:01:04-04:00` / updated `2026-07-23T18:15:00-04:00`
 
 # PROJECT-TODO — Orlando El Bastardo
@@ -190,6 +190,11 @@ GPU-accelerated review-render jobs completed end-to-end.
   heartbeat, reported git SHA, capabilities, Blender executable, and GPU health
   before returning the worker to the eligible pool. See
   `docs/planning/SCENE-RENDER-JOB-TYPE-PLAN.md`.
+- [ ] Add automatic render worker update discovery by git SHA — harness should
+  store the desired worker git SHA, compare it against each worker heartbeat,
+  and return an update instruction automatically when an idle worker is behind,
+  instead of requiring a manual `tools/update_worker.py --target-git-sha ...`
+  request.
 - [x] Show worker IP address on Studio Harness index — display workers as
   `worker-id (ip-address)` so operators can quickly identify and troubleshoot
   render machines from the dashboard.
