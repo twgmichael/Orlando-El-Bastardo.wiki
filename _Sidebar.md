@@ -27,7 +27,7 @@
 - [Wiki Sync Plan](Wiki-Sync-Plan)
 - [Agent Bus Plan](Agent-Bus-Plan)
 - [Production Designer Plan](Production-Designer-Plan)
-- [Worker Agent Plan](Worker-Agent-Plan)
+- [Worker Agent Plan](Worker-Agent-Plan-Development)
 - [Render PC Windows Boot Kiosk Plan](Render-PC-Windows-Boot-Kiosk-Plan)
 - [GPU Forced Blender Render Plan](GPU-Forced-Blender-Render-Plan)
 - [Studio Harness Vision](Studio-Harness-Vision)

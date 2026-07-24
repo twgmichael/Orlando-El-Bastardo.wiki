@@ -1,5 +1,5 @@
-> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `9cf85a0` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
-> Metadata: `register` / `active` / canonical for `project_roadmap` / created `2026-07-14T18:01:04-04:00` / updated `2026-07-20T17:05:00-04:00`
+> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `fb2f117` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Metadata: `register` / `active` / canonical for `project_roadmap` / created `2026-07-14T18:01:04-04:00` / updated `2026-07-23T18:15:00-04:00`
 
 # PROJECT-TODO — Orlando El Bastardo
 
@@ -53,6 +53,38 @@ visible shot.
      are clearly layered. Include structured detail pass-through for fields
      such as `shape`, `required_features`, `source_phrases`, `materials`, and
      `style_details`.
+   - [x] Add complete `oeb-studio-chat` trace ledger — keep the normal
+     thread/message/build-event tables optimized for chat UI rehydration, but
+     add append-only `studio_chat_trace_events` for full audit/reference
+     memory. Record every boundary crossing: user prompt saved, Ollama request
+     sent, Ollama response received, assistant text saved, JSON parse attempts
+     and failures, resolver prompts/responses/retries, validation errors,
+     accepted normalized specs, generated harness job payloads, job creation
+     responses, build/review status transitions, review artifacts, final inline
+     card snapshots, and exports. Add trace endpoints for thread, message, and
+     job review:
+     `GET /api/v1/studio-chat/threads/{thread_id}/trace`,
+     `GET /api/v1/studio-chat/messages/{message_id}/trace`, and
+     `GET /api/v1/studio-chat/jobs/{job_id}/trace`. Use one shared
+     `record_studio_chat_trace(...)` helper so the ledger stays flexible while
+     remaining boring and auditable.
+   - [ ] Update `oeb-studio-chat` working layout and worker gate — make the
+     center chat/thread cards the only scrolling column while the left thread
+     list/settings card and right raw-debug card stay fixed. Keep the
+     `Message the local OEB model` composer fixed at the bottom of the center
+     column. Remove the standalone `Review renders ready` status box. Add an
+     explicit render-worker availability indicator (`online` / `offline`) and
+     disable the chat `Send` button whenever no render-capable worker is
+     available. Have render workers mark themselves busy while running chat
+     build/review render jobs, and have the chat gate treat busy workers as
+     unavailable for new chat sends unless another render-capable worker is
+     idle.
+   - [x] Keep chat-originated standalone asset reviews asset-only — do not add
+     default floors, walls, room shells, base planes, or backdrop geometry for
+     grouped assets, semantic forms, props, vehicles, characters, or other
+     standalone asset builds. Carry `scene_shell: false` in the normalized spec
+     by default; allow `scene_shell: true` only when the user explicitly asks
+     for a location, set, room, ground, wall, or environment.
 2. **Asset registry lite, only as needed** — keep the registry focused on
    conversation grounding and pipeline lookup: `canonical_id`, kind, tags,
    availability, and seed data from `oeb.config.json`.
@@ -140,7 +172,7 @@ GPU-accelerated review-render jobs completed end-to-end.
 - [ ] Add failed jobs section to harness dashboard — show failed jobs from the
   last 24 hours so render failures remain visible from the main index instead
   of disappearing into the status count.
-- [ ] Force GPU rendering for GPU-capable Blender scene and asset renders —
+- [x] Force GPU rendering for GPU-capable Blender scene and asset renders —
   add the shared Blender device helper, worker `OEB_FORCE_CYCLES_GPU` contract,
   pre-render GPU probes, render-device metadata, and fail-fast CPU fallback
   checks. See `docs/planning/GPU-FORCED-BLENDER-RENDER-PLAN.md`.
@@ -153,15 +185,20 @@ GPU-accelerated review-render jobs completed end-to-end.
   version and git SHA, support drain mode, queue harness-triggered updates
   until idle, and block draining/updating workers from claiming new jobs. See
   `docs/planning/SCENE-RENDER-JOB-TYPE-PLAN.md`.
-- [ ] Add worker self-update executor and post-update probes — once a worker
+- [x] Add worker self-update executor and post-update probes — once a worker
   reaches `ready_to_update`, run the approved code sync/restart path and verify
   heartbeat, reported git SHA, capabilities, Blender executable, and GPU health
   before returning the worker to the eligible pool. See
   `docs/planning/SCENE-RENDER-JOB-TYPE-PLAN.md`.
-- [ ] Show worker IP address on Studio Harness index — display workers as
+- [x] Show worker IP address on Studio Harness index — display workers as
   `worker-id (ip-address)` so operators can quickly identify and troubleshoot
   render machines from the dashboard.
-- [ ] Add `pyproject.toml` to worker for clean `pip install -e .` installs
+- [x] Make render worker capability advertising truthful — workers must
+  advertise GPU/Cycles capabilities from current runtime probes, not stale
+  config alone. If `nvidia-smi`, Blender CUDA/OptiX discovery, or required
+  render devices fail, remove or mark degraded capabilities before the worker
+  can claim GPU-required jobs.
+- [x] Add `pyproject.toml` to worker for clean `pip install -e .` installs
 - [ ] Agent bus (AGENT-BUS-PLAN.md build checklist):
   - [ ] Human: create GitHub Project + add `project` scope to `gh` auth
   - [ ] `tools/agent_bus.py` (file/claim/report/block/query verbs + payload schema)
