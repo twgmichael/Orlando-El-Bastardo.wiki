@@ -1,4 +1,4 @@
-> Mirrored from [`PROJECT-DONE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-DONE.md) @ `4b7ca78` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`PROJECT-DONE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-DONE.md) @ `8da8f73` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `progress_report` / `active` / canonical for `project_journal` / created `2026-07-14T18:01:24-04:00` / updated `2026-07-26T00:00:00-04:00`
 
 # PROJECT-DONE — Orlando El Bastardo
@@ -28,6 +28,9 @@ sitting on top of a squished sphere on the right view.`
   its embedded Python could not import `oeb_blender`. The review script now
   bootstraps its own repository `tools/` directory before importing the shared
   render configuration package.
+- Fixed generic sphere execution so `shape_modifiers: ["half", "flat"]` creates
+  a capped hemisphere with a flat base instead of merely scaling a complete
+  sphere into a flattened ellipsoid.
 
 Validation:
 - Studio Chat targeted Docker tests passed: 45 tests.

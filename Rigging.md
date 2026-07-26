@@ -1,4 +1,4 @@
-> Mirrored from [`docs/RIGGING.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/RIGGING.md) @ `4b7ca78` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/RIGGING.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/RIGGING.md) @ `8da8f73` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `standard` / `approved` / canonical for `rigging_standard` / created `2026-07-06T19:37:01-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Rigging & retargeting standard — `oeb_humanoid_v1`
