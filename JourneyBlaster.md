@@ -1,4 +1,4 @@
-> Mirrored from [`docs/vehicles/JOURNEYBLASTER.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/vehicles/JOURNEYBLASTER.md) @ `5a34b1e` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/vehicles/JOURNEYBLASTER.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/vehicles/JOURNEYBLASTER.md) @ `7e4c200` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `design_record` / `active` / canonical for `journeyblaster_design` / created `2026-07-13T19:47:00-04:00` / updated `2026-07-19T03:10:00-04:00`
 
 # JourneyBlaster — ship design record (JB5K + JB100)

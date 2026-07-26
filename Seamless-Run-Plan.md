@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/SEAMLESS-RUN-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/SEAMLESS-RUN-PLAN.md) @ `5a34b1e` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/SEAMLESS-RUN-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/SEAMLESS-RUN-PLAN.md) @ `7e4c200` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `active` / canonical for `seamless_runs` / created `2026-07-06T22:40:24-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Seamless runs — why prompts persist, and the plan to end them
