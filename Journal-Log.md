@@ -1,4 +1,4 @@
-> Mirrored from [`PROJECT-DONE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-DONE.md) @ `7e4c200` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`PROJECT-DONE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-DONE.md) @ `e3ee6f0` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `progress_report` / `active` / canonical for `project_journal` / created `2026-07-14T18:01:24-04:00` / updated `2026-07-26T00:00:00-04:00`
 
 # PROJECT-DONE — Orlando El Bastardo
@@ -20,12 +20,14 @@ sitting on top of a squished sphere on the right view.`
   squished/flattened sphere intent, as scale and params metadata.
 - Improved Studio Chat browser error handling so non-JSON server failures show
   the HTTP failure instead of the misleading `Invalid JSON` message.
+- Fixed build-response serialization after the deployed API traceback showed a
+  newly created asset revision being returned before its database-generated UUID
+  and timestamp existed. Revision creation now flushes before trace and response
+  serialization, so a successfully assembled build job is not turned into a 500.
 
 Validation:
-- Studio Chat targeted Docker tests passed: 44 tests.
-- Full local Docker harness suite passed: 154 tests.
-- Python compile checks passed for touched server modules.
-- `node --check` passed for `studio_chat.js`.
+- Studio Chat targeted Docker tests passed: 45 tests.
+- Full local Docker harness suite passed: 155 tests.
 
 ---
 

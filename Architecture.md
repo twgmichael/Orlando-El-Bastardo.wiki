@@ -1,4 +1,4 @@
-> Mirrored from [`docs/ARCHITECTURE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/ARCHITECTURE.md) @ `7e4c200` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/ARCHITECTURE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/ARCHITECTURE.md) @ `e3ee6f0` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `spec` / `active` / canonical for `pipeline_architecture` / created `2026-07-03T21:43:45-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Architecture
