@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/PROGRESS-2026-07-05-ANIMATED-PREVIEW.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/PROGRESS-2026-07-05-ANIMATED-PREVIEW.md) @ `5019923` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/PROGRESS-2026-07-05-ANIMATED-PREVIEW.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/PROGRESS-2026-07-05-ANIMATED-PREVIEW.md) @ `5a34b1e` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `progress_report` / `archived` / created `2026-07-05T14:33:35-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Progress — 2026-07-05 — Animated preview (end-to-end motion render test)
