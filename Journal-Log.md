@@ -1,4 +1,4 @@
-> Mirrored from [`PROJECT-DONE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-DONE.md) @ `e3ee6f0` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`PROJECT-DONE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-DONE.md) @ `4b7ca78` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `progress_report` / `active` / canonical for `project_journal` / created `2026-07-14T18:01:24-04:00` / updated `2026-07-26T00:00:00-04:00`
 
 # PROJECT-DONE — Orlando El Bastardo
@@ -24,6 +24,10 @@ sitting on top of a squished sphere on the right view.`
   newly created asset revision being returned before its database-generated UUID
   and timestamp existed. Revision creation now flushes before trace and response
   serialization, so a successfully assembled build job is not turned into a 500.
+- Fixed the follow-up review failure where Blender produced zero views because
+  its embedded Python could not import `oeb_blender`. The review script now
+  bootstraps its own repository `tools/` directory before importing the shared
+  render configuration package.
 
 Validation:
 - Studio Chat targeted Docker tests passed: 45 tests.

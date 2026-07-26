@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/DIRECTOR-ROLE-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/DIRECTOR-ROLE-PLAN.md) @ `e3ee6f0` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/DIRECTOR-ROLE-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/DIRECTOR-ROLE-PLAN.md) @ `4b7ca78` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `active` / canonical for `director_role` / created `2026-07-17T00:00:00-04:00` / updated `2026-07-17T00:00:00-04:00`
 
 # Director Role Plan
