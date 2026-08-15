@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/RENDER-PC-WINDOWS-BOOT-KIOSK-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/RENDER-PC-WINDOWS-BOOT-KIOSK-PLAN.md) @ `3c0edd6` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/RENDER-PC-WINDOWS-BOOT-KIOSK-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/RENDER-PC-WINDOWS-BOOT-KIOSK-PLAN.md) @ `5d2e9e7` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `active` / canonical for `render_pc_windows_boot_kiosk` / created `2026-07-19T00:00:00-04:00` / updated `2026-07-19T05:00:00-04:00`
 
 # Render PC Windows Boot Kiosk Plan

@@ -1,4 +1,4 @@
-> Mirrored from [`docs/SCHEMA.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/SCHEMA.md) @ `3c0edd6` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/SCHEMA.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/SCHEMA.md) @ `5d2e9e7` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `spec` / `active` / canonical for `production_schema` / created `2026-07-06T09:00:16-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Schema design

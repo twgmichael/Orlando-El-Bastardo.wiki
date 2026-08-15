@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/STUDIO-HARNESS-DASHBOARD-OPERATIONS-PLAN-2026-07-20.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/STUDIO-HARNESS-DASHBOARD-OPERATIONS-PLAN-2026-07-20.md) @ `3c0edd6` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/STUDIO-HARNESS-DASHBOARD-OPERATIONS-PLAN-2026-07-20.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/STUDIO-HARNESS-DASHBOARD-OPERATIONS-PLAN-2026-07-20.md) @ `5d2e9e7` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `draft` / canonical for `studio_harness_dashboard_operations` / created `2026-07-20T00:00:00-04:00` / updated `2026-07-20T00:00:00-04:00`
 
 # Studio Harness Dashboard Operations Plan

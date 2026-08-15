@@ -1,4 +1,4 @@
-> Mirrored from [`docs/README.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/README.md) @ `3c0edd6` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/README.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/README.md) @ `5d2e9e7` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `reference` / `active` / canonical for `documentation_index` / created `2026-07-13T19:47:43-04:00` / updated `2026-07-16T19:16:39-04:00`
 
 # Orlando El Bastardo — Documentation
@@ -37,7 +37,7 @@ are not front-door reading unless they still serve the active production state.
 - [Asset Registry Plan](Asset-Registry-Plan) — lean registry for conversation grounding and pipeline lookup
 - [Conversation To Build Loop](Conversation-To-Build-Loop) — prompt-to-render loop verified across local/staging configuration
 - [Studio Harness Vision](Studio-Harness-Vision) — studio harness product and operations vision
-- [planning/HARNESS-RENDER-QUALITY-LANGUAGE.md](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/HARNESS-RENDER-QUALITY-LANGUAGE.md) — canonical draft/preview/final render quality language
+- [Harness Render Quality Language](Harness-Render-Quality-Language) — canonical draft/preview/final render quality language
 - [Worker Agent Plan](Worker-Agent-Plan-Development) — worker agent architecture, environment selection, and remaining install work
 - [Agent Bus Plan](Agent-Bus-Plan) — planned production issue bus
 - [Publishing Plan](Publishing-Plan) — public publishing and render upload flow
