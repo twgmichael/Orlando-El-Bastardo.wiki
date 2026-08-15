@@ -1,4 +1,4 @@
-> Mirrored from [`docs/archive/STUDIO-CHAT-LOCAL-LLM-OUTPUT-RESILIENCE-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/archive/STUDIO-CHAT-LOCAL-LLM-OUTPUT-RESILIENCE-PLAN.md) @ `993d213` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/archive/STUDIO-CHAT-LOCAL-LLM-OUTPUT-RESILIENCE-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/archive/STUDIO-CHAT-LOCAL-LLM-OUTPUT-RESILIENCE-PLAN.md) @ `cafb824` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `progress_report` / `archived` / created `2026-07-26T00:00:00-04:00` / updated `2026-08-15T00:00:00-04:00`
 
 # Studio Chat Local LLM Output Resilience Plan

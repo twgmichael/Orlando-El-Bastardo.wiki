@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/OEB-STUDIO-CHAT-LIGHTWEIGHT-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/OEB-STUDIO-CHAT-LIGHTWEIGHT-PLAN.md) @ `993d213` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/OEB-STUDIO-CHAT-LIGHTWEIGHT-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/OEB-STUDIO-CHAT-LIGHTWEIGHT-PLAN.md) @ `cafb824` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `active` / created `2026-08-05T21:30:07-04:00` / updated `2026-08-09T23:02:42-04:00`
 
 # OEB Studio Chat Lightweight Plan

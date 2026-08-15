@@ -1,4 +1,4 @@
-> Mirrored from [`docs/HARNESS-RENDER-QUALITY-LANGUAGE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/HARNESS-RENDER-QUALITY-LANGUAGE.md) @ `993d213` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/HARNESS-RENDER-QUALITY-LANGUAGE.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/HARNESS-RENDER-QUALITY-LANGUAGE.md) @ `cafb824` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `standard` / `active` / canonical for `harness_render_quality_language` / created `2026-07-20T00:00:00-04:00` / updated `2026-08-15T00:00:00-04:00`
 
 # Harness Render Quality Language

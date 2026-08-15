@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/VEHICLE-DISCOVERY-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/VEHICLE-DISCOVERY-PLAN.md) @ `993d213` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/VEHICLE-DISCOVERY-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/VEHICLE-DISCOVERY-PLAN.md) @ `cafb824` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `draft` / canonical for `vehicle_discovery_role` / created `2026-08-13T22:30:00-04:00` / updated `2026-08-13T23:15:00-04:00`
 
 # Vehicle Discovery Plan

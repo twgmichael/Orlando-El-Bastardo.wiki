@@ -1,4 +1,4 @@
-> Mirrored from [`docs/archive/PROGRESS-2026-07-06-PHASE4-5.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/archive/PROGRESS-2026-07-06-PHASE4-5.md) @ `993d213` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/archive/PROGRESS-2026-07-06-PHASE4-5.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/archive/PROGRESS-2026-07-06-PHASE4-5.md) @ `cafb824` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `progress_report` / `archived` / created `2026-07-06T09:13:12-04:00` / updated `2026-08-15T00:00:00-04:00`
 
 # Progress — 2026-07-06 — Phases 4 & 5: exporters, integration, LLM translator

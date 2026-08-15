@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/REVIEW-AUDIT.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/REVIEW-AUDIT.md) @ `993d213` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/REVIEW-AUDIT.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/REVIEW-AUDIT.md) @ `cafb824` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `reference` / `active` / created `2026-08-07T17:27:35-04:00` / updated `2026-08-15T00:00:00-04:00`
 
 # Studio Chat / Blender MCP Review — Discussion Audit

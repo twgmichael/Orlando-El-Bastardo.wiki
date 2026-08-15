@@ -1,4 +1,4 @@
-> Mirrored from [`docs/CONVERSATIONAL-SCENE-SCHEMA.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/CONVERSATIONAL-SCENE-SCHEMA.md) @ `993d213` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/CONVERSATIONAL-SCENE-SCHEMA.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/CONVERSATIONAL-SCENE-SCHEMA.md) @ `cafb824` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `spec` / `active` / canonical for `conversational_scene_schema` / created `2026-08-15T00:00:00-04:00` / updated `2026-08-15T00:00:00-04:00`
 
 # Conversational scene schema
