@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/STUDIO-CHAT-VS-BLENDER-MCP-REVIEW-CRITERIA.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/STUDIO-CHAT-VS-BLENDER-MCP-REVIEW-CRITERIA.md) @ `5d2e9e7` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/STUDIO-CHAT-VS-BLENDER-MCP-REVIEW-CRITERIA.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/STUDIO-CHAT-VS-BLENDER-MCP-REVIEW-CRITERIA.md) @ `993d213` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `standard` / `draft` / created `2026-08-06T12:48:09-04:00` / updated `2026-08-09T23:02:42-04:00`
 
 # Studio Chat vs. Blender MCP — Review Criteria

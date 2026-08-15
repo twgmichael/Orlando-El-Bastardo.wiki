@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/SCENE-RENDER-JOB-TYPE-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/SCENE-RENDER-JOB-TYPE-PLAN.md) @ `5d2e9e7` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/SCENE-RENDER-JOB-TYPE-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/SCENE-RENDER-JOB-TYPE-PLAN.md) @ `993d213` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `draft` / created `2026-07-19T16:50:26-04:00` / updated `2026-08-09T23:02:42-04:00`
 
 # Scene Render Job Type Plan

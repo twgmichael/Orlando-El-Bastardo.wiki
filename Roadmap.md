@@ -1,5 +1,5 @@
-> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `5d2e9e7` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
-> Metadata: `register` / `active` / canonical for `project_roadmap` / created `2026-07-14T18:01:04-04:00` / updated `2026-08-10T21:10:00-04:00`
+> Mirrored from [`PROJECT-TODO.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/PROJECT-TODO.md) @ `993d213` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Metadata: `register` / `active` / canonical for `project_roadmap` / created `2026-07-14T18:01:04-04:00` / updated `2026-08-15T00:00:00-04:00`
 
 # PROJECT-TODO — Orlando El Bastardo
 
@@ -50,13 +50,6 @@ visible shot.
 
 1. **Conversation-to-job intake** — build the smallest usable chat entry point
    where a creative request becomes a structured harness job payload.
-   - [ ] Simplify and consolidate schema discussion — unify `docs/SCHEMA.md`,
-     `docs/planning/SCENE-GRAPH-PRIMITIVE-BUILDER-PLAN.md`, and
-     `docs/planning/STUDIO-CHAT-ENDPOINT-PLAN.md` so the canonical production
-     schema, conversational scene-plan schema, and primitive-builder contract
-     are clearly layered. Include structured detail pass-through for fields
-     such as `shape`, `required_features`, `source_phrases`, `materials`, and
-     `style_details`.
    - [x] Add complete `oeb-studio-chat` trace ledger — keep the normal
      thread/message/build-event tables optimized for chat UI rehydration, but
      add append-only `studio_chat_trace_events` for full audit/reference

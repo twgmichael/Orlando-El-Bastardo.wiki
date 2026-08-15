@@ -1,5 +1,5 @@
-> Mirrored from [`docs/planning/GPU-FORCED-BLENDER-RENDER-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/GPU-FORCED-BLENDER-RENDER-PLAN.md) @ `5d2e9e7` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
-> Metadata: `plan` / `draft` / created `2026-07-20T00:00:00-04:00` / updated `2026-07-20T00:00:00-04:00`
+> Mirrored from [`docs/archive/GPU-FORCED-BLENDER-RENDER-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/archive/GPU-FORCED-BLENDER-RENDER-PLAN.md) @ `993d213` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Metadata: `plan` / `archived` / created `2026-07-20T00:00:00-04:00` / updated `2026-08-15T00:00:00-04:00`
 
 # GPU forced Blender render plan
 

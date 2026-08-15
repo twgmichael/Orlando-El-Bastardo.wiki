@@ -3,6 +3,7 @@
 **Design**
 - [Architecture](Architecture)
 - [Schema](Schema)
+- [Conversational Scene Schema](Conversational-Scene-Schema)
 - [Bar Scene](Bar-Scene)
 - [JourneyBlaster](JourneyBlaster)
 - [Spacescape](Spacescape)
@@ -33,7 +34,6 @@
 - [Production Designer Plan](Production-Designer-Plan)
 - [Worker Agent Plan](Worker-Agent-Plan-Development)
 - [Render PC Windows Boot Kiosk Plan](Render-PC-Windows-Boot-Kiosk-Plan)
-- [GPU Forced Blender Render Plan](GPU-Forced-Blender-Render-Plan)
 - [Studio Harness Vision](Studio-Harness-Vision)
 - [Studio Harness Ansible Spec](Studio-Harness-Ansible-Spec)
 - [Asset Registry Plan](Asset-Registry-Plan)
@@ -62,6 +62,7 @@
 - [OEB Studio Chat Progress (2026-07-23, Archived)](OEB-Studio-Chat-Progress-2026-07-23)
 - [Studio Chat Local LLM Output Resilience Plan (Archived)](Studio-Chat-Local-LLM-Output-Resilience-Plan)
 - [Open Questions](Open-Questions)
+- [GPU Forced Blender Render Plan (Archived)](GPU-Forced-Blender-Render-Plan)
 
 **Tracking**
 - [Roadmap](Roadmap)

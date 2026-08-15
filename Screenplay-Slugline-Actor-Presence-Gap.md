@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/SCREENPLAY-SLUGLINE-ACTOR-PRESENCE-GAP.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/SCREENPLAY-SLUGLINE-ACTOR-PRESENCE-GAP.md) @ `5d2e9e7` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/SCREENPLAY-SLUGLINE-ACTOR-PRESENCE-GAP.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/SCREENPLAY-SLUGLINE-ACTOR-PRESENCE-GAP.md) @ `993d213` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `reference` / `active` / created `2026-08-10T04:19:20-04:00` / updated `2026-08-10T04:28:11-04:00`
 
 # Screenplay Slugline Actor-Presence Gap

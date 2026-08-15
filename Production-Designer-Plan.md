@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/PRODUCTION-DESIGNER-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/PRODUCTION-DESIGNER-PLAN.md) @ `5d2e9e7` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/PRODUCTION-DESIGNER-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/PRODUCTION-DESIGNER-PLAN.md) @ `993d213` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `draft` / canonical for `production_designer_agent` / created `2026-07-11T21:32:45-04:00` / updated `2026-08-10T16:45:00-04:00`
 
 # Production designer plan — a set-building worker agent
