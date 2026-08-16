@@ -1,4 +1,4 @@
-> Mirrored from [`docs/SECURITY.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/SECURITY.md) @ `cafb824` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/SECURITY.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/SECURITY.md) @ `b05e03a` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `standard` / `approved` / canonical for `security_policy` / created `2026-07-14T19:48:29-04:00` / updated `2026-07-16T10:13:39-04:00`
 
 # Security and Privacy Policy

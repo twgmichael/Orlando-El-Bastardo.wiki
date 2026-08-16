@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/benchmarks/STUDIO-CHAT-VISUAL-VARIETY-BENCHMARK.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/benchmarks/STUDIO-CHAT-VISUAL-VARIETY-BENCHMARK.md) @ `cafb824` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/benchmarks/STUDIO-CHAT-VISUAL-VARIETY-BENCHMARK.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/benchmarks/STUDIO-CHAT-VISUAL-VARIETY-BENCHMARK.md) @ `b05e03a` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `register` / `active` / created `2026-08-06T15:08:01-04:00` / updated `2026-08-09T23:02:42-04:00`
 
 # Studio Chat Visual-Variety Benchmark

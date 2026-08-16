@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/UNIFIED-BLUEPRINT-PIPELINE-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/UNIFIED-BLUEPRINT-PIPELINE-PLAN.md) @ `cafb824` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/UNIFIED-BLUEPRINT-PIPELINE-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/UNIFIED-BLUEPRINT-PIPELINE-PLAN.md) @ `b05e03a` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `active` / canonical for `blueprint_pipeline_unification` / created `2026-08-09T21:53:36-04:00` / updated `2026-08-10T16:05:00-04:00`
 
 # Studio Chat / Production Pipeline Unification — Plan

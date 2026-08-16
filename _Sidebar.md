@@ -45,6 +45,8 @@
 - [Local Worker Operations Fix Plan](Local-Worker-Operations-Fix-Plan)
 - [Vehicle Discovery Plan](Vehicle-Discovery-Plan)
 - [LLM Asset & Character Matching Plan](LLM-Asset-Character-Matching-Plan)
+- [Producer Harness Render Dispatch Plan](Producer-Harness-Render-Dispatch-Plan)
+- [Location-Based Scene Grouping Insight](Location-Based-Scene-Grouping-Insight)
 - [OEB Scene Title Recreation Plan](OEB-Scene-Title-Recreation-Plan)
 - [OEB Studio Chat Lightweight Plan](OEB-Studio-Chat-Lightweight-Plan)
 - [Scene Render Job Type Plan](Scene-Render-Job-Type-Plan)

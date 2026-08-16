@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/SCENE-TITLE-RECREATION-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/SCENE-TITLE-RECREATION-PLAN.md) @ `cafb824` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/SCENE-TITLE-RECREATION-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/SCENE-TITLE-RECREATION-PLAN.md) @ `b05e03a` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `draft` / created `2026-08-04T18:58:09-04:00` / updated `2026-08-09T23:02:42-04:00`
 
 # OEB Scene Title Recreation Plan

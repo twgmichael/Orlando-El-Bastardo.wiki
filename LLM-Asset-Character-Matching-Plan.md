@@ -1,4 +1,4 @@
-> Mirrored from [`docs/planning/LLM-ASSET-MATCHING-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/LLM-ASSET-MATCHING-PLAN.md) @ `cafb824` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
+> Mirrored from [`docs/planning/LLM-ASSET-MATCHING-PLAN.md`](https://github.com/twgmichael/Orlando-El-Bastardo/blob/main/docs/planning/LLM-ASSET-MATCHING-PLAN.md) @ `b05e03a` — the repo is canonical. Edit there, not here; hand edits are overwritten by the next sync.
 > Metadata: `plan` / `draft` / canonical for `llm_asset_matching` / created `2026-08-13T23:45:00-04:00` / updated `2026-08-13T23:45:00-04:00`
 
 # LLM Asset & Character Matching Plan
